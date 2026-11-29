@@ -1,4 +1,4 @@
-ak = None #Akmülatör 
+ak = 0 #Akmülatör 
 pc = 1  # program sayacı 
 # komutları sürekli alıp işlemek için sonsuz döngü başlatılır.
 while True:
