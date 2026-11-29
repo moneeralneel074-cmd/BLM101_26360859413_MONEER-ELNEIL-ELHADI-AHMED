@@ -13,7 +13,7 @@
 * python "pyton projesi.py" 
 # Algoritma ve çalışma mantığı: 
 * 1 . Program başlangıcında akümülatör ('ak') ve program sayacı ('pc') tanımlanır.
-* 2 . Sonsuz döngü ('while True ') içinde kullanıcıdan bir komut alınır ve 'lower()' ile küçük harfe çevilir.
+* 2 . Sonsuz döngü ('while True ') içinde kullanıcıdan bir komut alınır ve 'lower()' ile küçük harfe çevirlir.
 * 3 . Komut 'halt' ise '"dur!"' mesajı yazdırılır ve döngü sonlandırır.
 * 4 . Komut 'load','add','sub' veya 'mul' ise kullanıcıdan bir tam sayı alınır ve ilgili işlem 'ak' üzerinde uygulanır.
 * 'load': 'ak' değerini girilen sayı ile günceller.
