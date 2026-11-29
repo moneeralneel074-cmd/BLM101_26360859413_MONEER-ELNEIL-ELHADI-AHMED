@@ -18,7 +18,7 @@
 * 4 . Komut 'load','add','sub' veya 'mul' ise kullanıcıda bir tam sayı alınır ve ilgili işlem 'ak' üzerinde uygulanır.
 * 'load': 'ak' değerini girilen sayı ile günceller.
 * 'add' : 'ak' değerine girilen sayıyı ekler.
-* 'sub' : 'ak' değeriniden girilen sayıyı çıkarır.
+* 'sub' : 'ak' değerinden girilen sayıyı çıkarır.
 * 'mul' : 'ak' değerini girilen sayı ile çarpar.
 * 5 . İşlem tamamlandığında 'pc' değeri 1 artırılır ve güncel 'pc' ile 'ak' değerleri ekrana yazdırılır.
 * 6 . Geçersiz bir komut girilirse '"Geçersiz komut!"' yazdırılır ve 'pc' artırılmadan bir sonraki döngü adımına geçilir.
