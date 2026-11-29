@@ -12,7 +12,7 @@
 * Yöntem 2(Terminal) : Terminal veya komut istemcisini bilgisayarınızdan açıp şu komutu yazarak programı çalıştırın:
 * python "pyton projesi.py" 
 # Algoritma ve çalışma mantığı : 
-* 1 . Program başlanıcında akümülatör ('ak') ve program sayacı ('pc') tanımlanır.
+* 1 . Program başlangıcında akümülatör ('ak') ve program sayacı ('pc') tanımlanır.
 * 2 . Sonsuz döngü ('while True ') içinde kullanıcıdan bir komut alınır ve 'lower()' ile küçük harfe çevilir.
 * 3 . Komut 'halt' ise '"dur!"' mesajı yazdırılır ve döngü sonlandırır.
 * 4 . Komut 'load','add','sub' veya 'mul' ise kullanıcıda bir tam sayı alınır ve ilgili işlem 'ak' üzerinde uygulanır.
