@@ -13,7 +13,7 @@ Makine Döngüsü ve Akümülatör (Accumulator) CPU Simülatörü.
 * Projeyi Github üzerinde indirin ve ´src´ klasörüne girin.
 * Yöntem 1(Visual Studio Code):Dosyayı Visual Studio code ile açıp çalıştırabilirsiniz:  
 * Yöntem 2(Terminal) : Terminal veya komut istemcisini bilgisayarınızdan açıp şu komutu yazarak programı çalıştırın:
-* python "pyton projesi.py" 
+* python "pyton_projesi.py" 
 # Algoritma ve çalışma mantığı,Kodun Mimarisi : 
 * 1 . Program başlangıcında akümülatör ('ak') ve program sayacı ('pc') tanımlanır.
 * 2 . Sonsuz döngü ('while True ') içinde kullanıcıdan bir komut alınır ve 'lower()' ile küçük harfe çevirlir.
