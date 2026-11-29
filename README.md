@@ -17,14 +17,15 @@ Makine Döngüsü ve Akümülatör (Accumulator) CPU Simülatörü.
 # Algoritma ve çalışma mantığı: 
 * 1 . Program başlangıcında akümülatör ('ak') ve program sayacı ('pc') tanımlanır.
 * 2 . Sonsuz döngü ('while True ') içinde kullanıcıdan bir komut alınır ve 'lower()' ile küçük harfe çevirlir.
-* 3 . Komut 'halt' ise '"dur!"' mesajı yazdırılır ve döngü sonlandırır.
-* 4 . Komut 'load','add','sub' veya 'mul' ise kullanıcıdan bir tam sayı alınır ve ilgili işlem 'ak' üzerinde uygulanır.
+* 3 . Strip() Metodu : kullanıcıdan alınan komut metninin başındaki ve sonundaki gereksiz boşlukları(space)temizler. 
+* 4 . Komut 'halt' ise '"dur!"' mesajı yazdırılır ve döngü sonlandırır.
+* 5 . Komut 'load','add','sub' veya 'mul' ise kullanıcıdan bir tam sayı alınır ve ilgili işlem 'ak' üzerinde uygulanır.
 * 'load': 'ak' değerini girilen sayı ile günceller.
 * 'add' : 'ak' değerine girilen sayıyı ekler.
 * 'sub' : 'ak' değerinden girilen sayıyı çıkarır.
 * 'mul' : 'ak' değerini girilen sayı ile çarpar.
-* 5 . İşlem tamamlandığında 'pc' değeri 1 artırılır ve güncel 'pc' ile 'ak' değerleri ekrana yazdırılır.
-* 6 . Geçersiz bir komut girilirse '"Geçersiz komut!"' yazdırılır ve 'pc' artırılmadan bir sonraki döngü adımına geçilir.
+* 6 . İşlem tamamlandığında 'pc' değeri 1 artırılır ve güncel 'pc' ile 'ak' değerleri ekrana yazdırılır.
+* 7 . Geçersiz bir komut girilirse '"Geçersiz komut!"' yazdırılır ve 'pc' artırılmadan bir sonraki döngü adımına geçilir.
 ```  ## Örnek çalıştırma
 ´´´çıktılar :
 bir komut gir : load
