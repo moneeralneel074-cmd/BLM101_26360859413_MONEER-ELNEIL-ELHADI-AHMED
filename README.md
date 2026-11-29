@@ -4,14 +4,14 @@
  öğrenci numarası : 26360859413. 
  # Proje Konusu : 
   Makine Döngüsü ve Akümülatör (Accumulator) CPU Simülatörü.
- # Kurulum ve çalıştırma :
+ # Kurulum ve çalıştırma:
 * Bu projeyi çalıştırmak için bilgisayarınızda python kurulu olmalıdır.
 * Gerekli python sürümü : python3.x(örneğin: python 3.14).
 * Projeyi Github üzerinde indirin ve ´src´ klasörüne girin.
 * Yöntem 1(Visual Studio Code):Dosyayı Visual Studio code ile açıp çalıştırabilirsiniz:  
 * Yöntem 2(Terminal) : Terminal veya komut istemcisini bilgisayarınızdan açıp şu komutu yazarak programı çalıştırın:
 * python "pyton projesi.py" 
-# Algoritma ve çalışma mantığı : 
+# Algoritma ve çalışma mantığı: 
 * 1 . Program başlangıcında akümülatör ('ak') ve program sayacı ('pc') tanımlanır.
 * 2 . Sonsuz döngü ('while True ') içinde kullanıcıdan bir komut alınır ve 'lower()' ile küçük harfe çevilir.
 * 3 . Komut 'halt' ise '"dur!"' mesajı yazdırılır ve döngü sonlandırır.
