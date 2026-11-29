@@ -2,7 +2,7 @@ ak = None #Akmülatör
 pc = 1  # program sayacı 
 # komutları sürekli alıp işlemek için sonsuz döngü başlatılır.
 while True:
-    komut = input("Bir komut gir: ").lower() #kulanıcıdan komut alınır ve küçük harfe çevilir. 
+    komut = input("Bir komut gir: ").strip().lower() #kulanıcıdan komut alınır ve küçük harfe çevilir. 
 
     if komut == "halt":
         print("Dur!")
